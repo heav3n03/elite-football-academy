@@ -50,7 +50,19 @@ export default function Navbar() {
           <Link href="/recovery">
             Recovery
           </Link>
+<Link
+  href="/dashboard"
+  className="hover:text-gray-300"
+>
+  Dashboard
+</Link>
 
+<Link
+  href="/assessment"
+  className="hover:text-gray-300"
+>
+  Assessment
+</Link>
         </div>
 
       </div>

@@ -185,7 +185,39 @@ ${goal}
           placeholder="Main Goal"
           className="w-full p-4 bg-gray-900 rounded"
         />
+<h2 className="text-2xl font-bold mt-8">
+  Skill Ratings (1-10)
+</h2>
 
+<input
+  id="shooting"
+  placeholder="Shooting (1-10)"
+  className="w-full p-4 bg-gray-900 rounded"
+/>
+
+<input
+  id="passing"
+  placeholder="Passing (1-10)"
+  className="w-full p-4 bg-gray-900 rounded"
+/>
+
+<input
+  id="dribbling"
+  placeholder="Dribbling (1-10)"
+  className="w-full p-4 bg-gray-900 rounded"
+/>
+
+<input
+  id="vision"
+  placeholder="Vision (1-10)"
+  className="w-full p-4 bg-gray-900 rounded"
+/>
+
+<input
+  id="fitnessScore"
+  placeholder="Fitness (1-10)"
+  className="w-full p-4 bg-gray-900 rounded"
+/>
         <button
           onClick={() => {
 
@@ -230,7 +262,35 @@ ${goal}
                 "goal"
               ) as HTMLInputElement
             ).value;
+const shooting = (
+  document.getElementById(
+    "shooting"
+  ) as HTMLInputElement
+).value;
 
+const passing = (
+  document.getElementById(
+    "passing"
+  ) as HTMLInputElement
+).value;
+
+const dribbling = (
+  document.getElementById(
+    "dribbling"
+  ) as HTMLInputElement
+).value;
+
+const vision = (
+  document.getElementById(
+    "vision"
+  ) as HTMLInputElement
+).value;
+
+const fitnessScore = (
+  document.getElementById(
+    "fitnessScore"
+  ) as HTMLInputElement
+).value;
             localStorage.setItem(
               "playerPosition",
               position
@@ -265,7 +325,30 @@ ${goal}
               "playerGoal",
               goal
             );
+localStorage.setItem(
+  "shooting",
+  shooting
+);
 
+localStorage.setItem(
+  "passing",
+  passing
+);
+
+localStorage.setItem(
+  "dribbling",
+  dribbling
+);
+
+localStorage.setItem(
+  "vision",
+  vision
+);
+
+localStorage.setItem(
+  "fitnessScore",
+  fitnessScore
+);
             generatePlan(
               position,
               fitness,
